@@ -63,6 +63,12 @@ class Settings(context: Context) {
         prefs.edit().putInt(KEY_POS_X, x).putInt(KEY_POS_Y, y).apply()
     }
 
+    /** Apply the Studio's shared tracking/render configuration to either surface. */
+    fun applyStudioConfiguration(renderer: VirtualFaceCaptureRenderer) {
+        renderer.setTargetRenderFps(studioRenderFps)
+        renderer.setTrackingSmoothing(trackingSmoothing)
+    }
+
     fun animMapping(): AnimMapping = AnimMapping(prefs, modelId)
 
     fun registerListener(listener: SharedPreferences.OnSharedPreferenceChangeListener) {
