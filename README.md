@@ -282,7 +282,7 @@ O repositório final será preparado após a conclusão do desenvolvimento e da 
 
 O aplicativo já pode ser baixado pelo artefato gerado no GitHub Actions:
 
-**[⬇️ Baixar Live2D VTuber Studio (APK)](https://github.com/theB1T3of87/repo-final/actions/runs/46173356810)**
+**[⬇️ Baixar Live2D VTuber Studio (APK)](https://github.com/theB1T3of87/repo-final/actions/runs/46187903428)**
 
 Na página da compilação, procure a seção **Artifacts** e baixe o arquivo **Live2D-Vtuber-Studio-debug**. O APK está dentro do ZIP baixado.
 
