@@ -278,9 +278,15 @@ O repositório final será preparado após a conclusão do desenvolvimento e da 
 
 ## Download
 
-**Download oficial: em breve.**
+### APK para Android (versão de desenvolvimento)
 
-O link oficial de lançamento será adicionado aqui quando o aplicativo estiver pronto para distribuição pública. Até lá, os APKs gerados a partir deste repositório devem ser considerados versões de desenvolvimento.
+O aplicativo já pode ser baixado pelo artefato gerado no GitHub Actions:
+
+**[⬇️ Baixar Live2D VTuber Studio (APK)](https://github.com/theB1T3of87/repo-final/actions/runs/46173356810)**
+
+Na página da compilação, procure a seção **Artifacts** e baixe o arquivo **Live2D-Vtuber-Studio-debug**. O APK está dentro do ZIP baixado.
+
+> Esta é uma compilação de desenvolvimento (*debug*), não uma versão final de lançamento. O artefato fica disponível por tempo limitado no GitHub Actions e pode exigir que você esteja conectado ao GitHub para baixá-lo. Para instalar, extraia o ZIP e abra o arquivo `app-debug.apk` em um dispositivo Android ARM64 compatível.
 
 ## Contribuições e relatos de bugs
 
@@ -298,7 +304,7 @@ Ao relatar um problema, inclua:
 
 Tem dúvidas, sugestões ou encontrou algum problema? Entre em contato:
 
-- **E-mail:** [av3rytheB1T3@gmail.com](mailto:av3rytheB1T3@gmail.com)
+- **E-mail:** [av3rytheb1t3@gmail.com](mailto:av3rytheb1t3@gmail.com)
 - **Discord:** [av3rytheb1t3](https://discord.com/users/av3rytheb1t3)
 - **GitHub:** [theB1T3of87](https://github.com/theB1T3of87)
 
